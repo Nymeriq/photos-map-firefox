@@ -1,6 +1,6 @@
 # Privacy policy
 
-Map for Google Photos adds a map of your photos to Google Photos on the web. This is everything it does with your data.
+Photo Map for Google Photos (Firefox port of Taylor McKnight's "Map for Google Photos") adds a map of your photos to Google Photos on the web. This is everything it does with your data.
 
 **What it reads.** While you use photos.google.com, it reads each photo's location, date, size and thumbnail address from Google Photos, through your own signed-in session, the same way Google Photos' page reads your timeline. It only reads: it never changes, uploads or deletes anything in your library. When you put a search's results on the map, it asks Google Photos' own search for them, the same way the search page does, and finds each one's place among the locations it already has.
 
@@ -12,6 +12,6 @@ Map for Google Photos adds a map of your photos to Google Photos on the web. Thi
 
 **What it doesn't do.** No analytics, no ads, no tracking, no accounts, and no selling or sharing of data.
 
-**Questions.** Open an issue at https://github.com/gtmcknight/photos-map/issues.
+**Questions.** Open an issue at https://github.com/Nymeriq/photos-map-firefox/issues.
 
 Last updated November 17, 2026.

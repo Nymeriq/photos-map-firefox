@@ -1,6 +1,10 @@
-# Map for Google Photos
+# Photo Map for Google Photos — Firefox port
 
-Google Photos has a map on your phone but not on the web. This Chrome extension adds one: a **Map** item in Google Photos' left menu, next to Places. [taylor.fyi/map-for-google-photos](https://taylor.fyi/map-for-google-photos/)
+> **This is an unofficial Firefox port** of [**Map for Google Photos**](https://github.com/gtmcknight/photos-map) by **Taylor McKnight** (MIT licence), the Chrome extension available in the [Chrome Web Store](https://chromewebstore.google.com/detail/map-for-google-photos/dcklgjofhapneoalkcfiilommdempmjp). All the credit for the extension itself goes to the original author. This port is not affiliated with or endorsed by Taylor McKnight or Google. "Google Photos" is a trademark of Google LLC, used here only to say which service the extension works with.
+>
+> What changed in this port (see [FIREFOX.md](FIREFOX.md)): a Firefox manifest, and a few build-time patches to MapLibre so the map works inside Firefox content scripts on Google Photos (Trusted Types, cross-realm objects). Nothing else in the extension was changed.
+
+Google Photos has a map on your phone but not on the web. This browser extension adds one: a **Map** item in Google Photos' left menu, next to Places. [taylor.fyi/map-for-google-photos](https://taylor.fyi/map-for-google-photos/)
 
 ![The Map page in Google Photos: photo bubbles and a heat map over Europe, the photos in view beside it, and the year bar](docs/map.jpg)
 
@@ -18,12 +22,12 @@ Your photos' locations are read from your own signed-in Google Photos page and k
 
 ## Install
 
-Add it from the [Chrome Web Store](https://chromewebstore.google.com/detail/map-for-google-photos/dcklgjofhapneoalkcfiilommdempmjp), then open [photos.google.com](https://photos.google.com) and click **Map**.
+Install it from Firefox Add-ons (addons.mozilla.org; link to be added once published), or use the original from the [Chrome Web Store](https://chromewebstore.google.com/detail/map-for-google-photos/dcklgjofhapneoalkcfiilommdempmjp) in Chrome. Then open [photos.google.com](https://photos.google.com) and click **Map**.
 
 ## Install from source
 
 1. `npm install && npm run build`
-2. In Chrome, open `chrome://extensions`, turn on Developer mode, click **Load unpacked**, and pick the `dist` folder.
+2. In Firefox, open `about:debugging#/runtime/this-firefox`, click **Load Temporary Add-on…**, and pick `dist/manifest.json`.
 3. Open [photos.google.com](https://photos.google.com) and click **Map**.
 
 The first visit reads your library once (about 4 minutes for 100,000 photos) and fills the map as it goes. After that it opens at once, adds new photos quietly, and does a full pass weekly to drop deleted ones.
@@ -35,7 +39,7 @@ The first visit reads your library once (about 4 minutes for 100,000 photos) and
   - `photos-map:light` and `photos-map:dark` preview a theme; `photos-map:wipe` forgets the cache to replay a first visit.
   - `photos-map:slow` and `photos-map:fast` play the photo open and close animations at 1/12 speed and back.
   - `<html data-pm-log>` keeps a short trail of what the content script did.
-- `npm run check` runs the type check and tests. `npm run zip` builds the release and packs it for the Chrome Web Store.
+- `npm run check` runs the type check and tests. `npm run zip` builds the release and packs it for Firefox Add-ons (AMO).
 
 ## How it fits together
 
