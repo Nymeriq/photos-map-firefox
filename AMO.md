@@ -5,7 +5,7 @@
 npm ci --ignore-scripts
 npm run check          # type check + 32 tests
 node build.mjs         # → dist/
-cd dist && zip -qr -X ../photo-map-for-google-photos-firefox-1.1.0.xpi . && cd ..
+cd dist && zip -qr -X ../photo-map-for-google-photos-1.1.0.xpi . && cd ..
 git archive --format=zip -o photo-map-source-1.1.0.zip HEAD   # source for the reviewers
 ```
 Lint: `npx addons-linter dist` (0 errors; warnings explained below).
