@@ -20,7 +20,7 @@ Lint: `npx addons-linter dist` (0 errors; warnings explained below).
 - Testing needs a Google account with geotagged photos; open photos.google.com and click "Map" in the left menu.
 
 ## Listing text
-- Name: Photo Map for Google Photos (Firefox port)
+- Name: Photo Map for Google Photos  (do not put "Firefox" or "Mozilla" in the name: AMO rejects trademarks in add-on names)
 - Summary: A map of where your Google Photos pictures were taken. Locations stay on your computer.
 - Description: see README.md. Include the credit line: "Firefox port of 'Map for Google Photos' by Taylor McKnight (MIT) — https://github.com/gtmcknight/photos-map . Not affiliated with Google."
 - Category: Photos, Music & Videos. Licence: MIT. Privacy policy: PRIVACY.md (raw GitHub URL or paste text). Support site: the repo's issues page.
